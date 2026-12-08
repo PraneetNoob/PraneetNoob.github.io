@@ -1,0 +1,1 @@
+(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,72272,e=>{"use strict";var i=e.i(43476),c=e.i(71645);e.s(["default",0,function({to:e}){return(0,c.useEffect)(()=>{window.location.replace(e)},[e]),(0,i.jsx)("main",{className:"wrap",children:(0,i.jsx)("p",{children:(0,i.jsx)("a",{href:e,children:"Continue"})})})}])}]);
